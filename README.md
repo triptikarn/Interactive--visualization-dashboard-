@@ -1,16 +1,41 @@
-# React + Vite
+# Interactive Visualization Dashboard — Charts with React and Recharts
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive data visualization dashboard built with React and Recharts. It displays data through pie, line, and bar charts so complex metrics are easier to read and compare.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Pie chart demo (`PieChartDemo.jsx`)
+- Line chart demo (`LineChartDemo.jsx`)
+- Bar chart demo (`BarChartdemo.jsx`)
+- Each chart type kept in its own component
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Recharts 3
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/triptikarn/Interactive--visualization-dashboard-.git
+cd Interactive--visualization-dashboard-
+npm install
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── BarChartdemo.jsx
+├── LineChartDemo.jsx
+├── PieChartDemo.jsx
+├── App.jsx
+└── main.jsx
+```
+
+## Author
+
+Tripti Karn — https://github.com/triptikarn
